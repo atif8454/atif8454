@@ -4,122 +4,121 @@ export default function MindMap() {
   return (
     <section id="mindmap" className="mindmap-section">
 
-        <div className="mindmap-header">
-        <h2>Structural Dimensions of Education</h2>
+      <div className="mindmap-header">
+        <h2>Comparative Knowledge Architecture</h2>
         <p>
-          A comparative exploration of foundational philosophy,
-          instructional practice, and institutional architecture
-          across civilisational and contemporary systems.
+          A layered examination of how different eras conceptualised
+          purpose, authority, transmission, and institutional design in education.
         </p>
       </div>
 
       <div className="mindmap-grid">
 
-        {/* PHILOSOPHIES */}
+        {/* PURPOSE */}
         <div className="mindmap-card">
-          <div className="card-title">Philosophical Foundations</div>
+          <div className="card-title">Purpose & Vision</div>
 
           <div className="card-columns">
 
             <div className="column ancient">
-              <h4>Heritage Model</h4>
+              <h4>Classical Orientation</h4>
               <ul>
-                <li>Self-realisation as ultimate objective</li>
-                <li>Moral cultivation before skill acquisition</li>
-                <li>Knowledge intertwined with spirituality</li>
-                <li>Duty-centered worldview</li>
-                <li>Wisdom transmitted across generations</li>
-                <li>Inner discipline over external validation</li>
-                <li>Harmony between human and cosmos</li>
-                <li>Learning as lifelong character shaping</li>
+                <li>Formation of ethical consciousness</li>
+                <li>Integration of intellect and spirituality</li>
+                <li>Preparation for social duty and harmony</li>
+                <li>Self-mastery as foundational success</li>
+                <li>Holistic development of mind and conduct</li>
+                <li>Learning aligned with cosmic order</li>
+                <li>Inner clarity before external achievement</li>
+                <li>Education as a path of wisdom</li>
               </ul>
             </div>
 
             <div className="column modern">
-              <h4>Contemporary Model</h4>
+              <h4>Contemporary Orientation</h4>
               <ul>
-                <li>Outcome-oriented achievement metrics</li>
-                <li>Scientific reasoning and validation</li>
-                <li>Data-backed knowledge systems</li>
-                <li>Global competitiveness mindset</li>
-                <li>Innovation-driven thinking</li>
-                <li>Individual performance optimisation</li>
-                <li>Secular and interdisciplinary frameworks</li>
-                <li>Education as socio-economic mobility</li>
+                <li>Skill acquisition for economic systems</li>
+                <li>Innovation and technological advancement</li>
+                <li>Global workforce preparedness</li>
+                <li>Competitive performance metrics</li>
+                <li>Problem-solving and analytical reasoning</li>
+                <li>Career acceleration pathways</li>
+                <li>Measurable productivity outcomes</li>
+                <li>Education as growth infrastructure</li>
               </ul>
             </div>
 
           </div>
         </div>
 
-        {/* PEDAGOGY */}
+        {/* KNOWLEDGE STRUCTURE */}
         <div className="mindmap-card">
-          <div className="card-title">Instructional Architecture</div>
+          <div className="card-title">Knowledge Structure</div>
 
           <div className="card-columns">
 
             <div className="column ancient">
-              <h4>Heritage Model</h4>
+              <h4>Classical Orientation</h4>
               <ul>
-                <li>Mentor-immersive apprenticeship</li>
-                <li>Dialogic debate and reflective inquiry</li>
-                <li>Memorisation with interpretive depth</li>
-                <li>Nature-integrated experiential learning</li>
-                <li>Observation-based skill refinement</li>
-                <li>Collective living and shared duties</li>
-                <li>Embodied learning practices</li>
-                <li>Slow mastery over rapid completion</li>
+                <li>Oral preservation and memory culture</li>
+                <li>Symbolic and metaphysical frameworks</li>
+                <li>Teacher-centered interpretation</li>
+                <li>Contextual and situational wisdom</li>
+                <li>Integration of arts, science, and philosophy</li>
+                <li>Experiential internalisation of teachings</li>
+                <li>Dialogue-based clarification</li>
+                <li>Knowledge guarded within scholarly circles</li>
               </ul>
             </div>
 
             <div className="column modern">
-              <h4>Contemporary Model</h4>
+              <h4>Contemporary Orientation</h4>
               <ul>
-                <li>Digital-first learning environments</li>
-                <li>Adaptive algorithmic instruction</li>
-                <li>Standardised modular curriculum</li>
-                <li>Collaborative interdisciplinary projects</li>
-                <li>Simulation and virtual laboratories</li>
-                <li>Continuous assessment analytics</li>
-                <li>Scalable online ecosystems</li>
-                <li>Rapid certification pathways</li>
+                <li>Written and digital repositories</li>
+                <li>Empirical and experimental validation</li>
+                <li>Peer-reviewed knowledge production</li>
+                <li>Specialised disciplinary segmentation</li>
+                <li>Data-driven knowledge refinement</li>
+                <li>Cloud-based information access</li>
+                <li>Cross-border academic collaboration</li>
+                <li>Open-source dissemination models</li>
               </ul>
             </div>
 
           </div>
         </div>
 
-        {/* INSTITUTIONS */}
+        {/* INSTITUTIONAL SYSTEMS */}
         <div className="mindmap-card">
-          <div className="card-title">Institutional Ecosystems</div>
+          <div className="card-title">Institutional Systems</div>
 
           <div className="card-columns">
 
             <div className="column ancient">
-              <h4>Heritage Model</h4>
+              <h4>Classical Orientation</h4>
               <ul>
-                <li>Residential knowledge communities</li>
-                <li>Learning embedded in daily life</li>
-                <li>Decentralised scholarly networks</li>
-                <li>Guru-led intellectual circles</li>
-                <li>Community-sustained support</li>
-                <li>Selective admission structures</li>
-                <li>Scriptural preservation traditions</li>
-                <li>Intergenerational transmission continuity</li>
+                <li>Small-scale residential learning hubs</li>
+                <li>Mentor-disciple relational continuity</li>
+                <li>Community-supported scholarship</li>
+                <li>Limited access and structured entry</li>
+                <li>Knowledge embedded in daily living</li>
+                <li>Personalised guidance models</li>
+                <li>Decentralised academic clusters</li>
+                <li>Tradition-sustained intellectual lineage</li>
               </ul>
             </div>
 
             <div className="column modern">
-              <h4>Contemporary Model</h4>
+              <h4>Contemporary Orientation</h4>
               <ul>
-                <li>Structured school-to-university pipeline</li>
-                <li>Public and private institutional models</li>
-                <li>Accreditation and regulatory frameworks</li>
-                <li>Research-driven knowledge production</li>
-                <li>International exchange ecosystems</li>
-                <li>Credential-based validation systems</li>
-                <li>Mass-access online platforms</li>
-                <li>Industry-academic integration networks</li>
+                <li>Mass-scale educational infrastructure</li>
+                <li>Standardised administrative governance</li>
+                <li>Public-private institutional diversity</li>
+                <li>Regulatory accreditation systems</li>
+                <li>Global university networks</li>
+                <li>Hybrid and remote learning platforms</li>
+                <li>Industry-integrated research models</li>
+                <li>Credential-based recognition structures</li>
               </ul>
             </div>
 
@@ -128,6 +127,5 @@ export default function MindMap() {
 
       </div>
     </section>
-    
   );
 }

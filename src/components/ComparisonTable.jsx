@@ -5,10 +5,10 @@ export default function ComparisonTable() {
     <section id="comparison" className="ct-section">
 
       <div className="ct-header">
-        <h2>Comparative Dimensions</h2>
+        <h2>Comparative Educational Frameworks</h2>
         <p>
-          A structured examination of systemic contrasts across
-          purpose, pedagogy, authority, and knowledge architecture.
+          A multidimensional analysis of how different eras structured
+          authority, evaluation, accessibility, and knowledge ecosystems.
         </p>
       </div>
 
@@ -16,90 +16,90 @@ export default function ComparisonTable() {
 
         {/* HEADER ROW */}
         <div className="ct-row ct-head">
-          <div className="ct-col ct-category">Dimension</div>
-          <div className="ct-col ct-ancient-head">Heritage Model</div>
-          <div className="ct-col ct-modern-head">Contemporary Model</div>
+          <div className="ct-col ct-category">Analytical Lens</div>
+          <div className="ct-col ct-ancient-head">Classical Paradigm</div>
+          <div className="ct-col ct-modern-head">Contemporary Paradigm</div>
         </div>
 
         {/* ROWS */}
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Primary Objective</div>
+          <div className="ct-col ct-category">Core Intention</div>
           <div className="ct-col ct-ancient">
-            Formation of ethical selfhood and inner equilibrium.
+            Cultivation of inner wisdom, ethical alignment, and disciplined character.
           </div>
           <div className="ct-col ct-modern">
-            Preparation for economic participation and innovation ecosystems.
+            Development of specialised skills aligned with economic and technological systems.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Nature of Knowledge</div>
+          <div className="ct-col ct-category">Source of Authority</div>
           <div className="ct-col ct-ancient">
-            Sacred, experiential, transmitted through lineage and lived insight.
+            Revered mentors and lineage-based intellectual traditions.
           </div>
           <div className="ct-col ct-modern">
-            Structured, codified, validated through research and replication.
+            Institutional governance, peer review, and regulatory accreditation.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Learning Environment</div>
+          <div className="ct-col ct-category">Knowledge Validation</div>
           <div className="ct-col ct-ancient">
-            Immersive residential communities integrated with nature.
+            Experiential insight, dialogue, and interpretive mastery.
           </div>
           <div className="ct-col ct-modern">
-            Institutional campuses, digital platforms, and virtual systems.
+            Empirical research, data analysis, and replicable methodologies.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Teacher Role</div>
+          <div className="ct-col ct-category">Learning Structure</div>
           <div className="ct-col ct-ancient">
-            Spiritual guide, moral authority, lifelong mentor.
+            Personalised mentorship within immersive residential settings.
           </div>
           <div className="ct-col ct-modern">
-            Facilitator, evaluator, curriculum designer, performance coach.
+            Modular curriculum delivered across physical and digital platforms.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Assessment Logic</div>
+          <div className="ct-col ct-category">Evaluation System</div>
           <div className="ct-col ct-ancient">
-            Continuous observation, practical demonstration, character validation.
+            Continuous observation and character-based assessment.
           </div>
           <div className="ct-col ct-modern">
-            Standardised testing, grading systems, performance analytics.
+            Standardised testing, grading scales, and performance analytics.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Access Model</div>
+          <div className="ct-col ct-category">Knowledge Access</div>
           <div className="ct-col ct-ancient">
-            Selective participation influenced by social hierarchy.
+            Restricted to select communities under guided transmission.
           </div>
           <div className="ct-col ct-modern">
-            Broad inclusion frameworks with policy-driven accessibility.
+            Broad access through global networks and digital dissemination.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Knowledge Transmission</div>
+          <div className="ct-col ct-category">Temporal Outlook</div>
           <div className="ct-col ct-ancient">
-            Oral tradition, memorisation, interpretive dialogue.
+            Long-term intellectual and spiritual continuity.
           </div>
           <div className="ct-col ct-modern">
-            Digital repositories, cloud databases, global publication systems.
+            Rapid adaptability to evolving socio-economic landscapes.
           </div>
         </div>
 
         <div className="ct-row">
-          <div className="ct-col ct-category">Temporal Orientation</div>
+          <div className="ct-col ct-category">Societal Integration</div>
           <div className="ct-col ct-ancient">
-            Long-term self-mastery and spiritual continuity.
+            Education embedded within community life and cultural preservation.
           </div>
           <div className="ct-col ct-modern">
-            Short-cycle outputs aligned with market demands.
+            Education integrated with industry, policy, and global markets.
           </div>
         </div>
 

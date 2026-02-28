@@ -2,7 +2,7 @@ import "../styles/hero.css";
 
 export default function HeroSection() {
   return (
-    <section className="hero">
+    <section id="hero" className="hero">
 
       <div className="panel left">
         <div className="inner">
@@ -11,12 +11,13 @@ export default function HeroSection() {
           </h1>
 
           <p className="subtitle">
-            Knowledge was cultivated through discipline, immersion,
-            and moral responsibility — shaping character before career.
+            Education rooted in contemplation, ethical discipline,
+            and holistic self-development — where wisdom preceded
+            professional ambition.
           </p>
 
           <button className="btn left-btn">
-            Traditional Knowledge Era
+            Heritage Knowledge Framework
           </button>
         </div>
       </div>
@@ -28,12 +29,13 @@ export default function HeroSection() {
           </h1>
 
           <p className="subtitle">
-            Learning engineered for scalability, performance metrics,
-            and global digital infrastructure.
+            Structured, data-driven, and globally networked —
+            designed to optimise outcomes, innovation,
+            and scalable knowledge access.
           </p>
 
           <button className="btn right-btn">
-            Technological Knowledge Age
+            Digital & AI Knowledge Era
           </button>
         </div>
       </div>
@@ -41,7 +43,7 @@ export default function HeroSection() {
       <div className="divider-line"></div>
 
       <div className="vs-badge">
-        VS
+        CONTINUUM
       </div>
 
     </section>

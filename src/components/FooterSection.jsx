@@ -7,53 +7,54 @@ export default function FooterSection() {
       <div className="ft-container">
 
         <div className="ft-topline">
-          Crafted for <span>Comparative Education Studies</span> —
-          Where Ancient Insight meets Intelligent Systems
+          A Comparative Inquiry into <span>Ancient & Modern Education Systems</span> —
+          Bridging Civilizational Wisdom with Contemporary Intelligence
         </div>
 
         <div className="ft-card">
 
           <div className="ft-left">
-            <h3>Project Submission Details</h3>
+            <h3>Academic Submission</h3>
 
             <div className="ft-detail">
-              <span>Name</span>
-              <p>Khan Mohd Arslan Mohd Ansar</p>
+              <span>Student Name</span>
+              <p>Atif Nizam khan</p>
             </div>
 
             <div className="ft-detail">
-              <span>Roll No</span>
-              <p>25AI52</p>
+              <span>Roll Number</span>
+              <p>25AI46</p>
             </div>
 
             <div className="ft-detail">
-              <span>Branch</span>
+              <span>Programme</span>
               <p>AIML 1</p>
             </div>
 
             <div className="ft-detail">
-              <span>Subject</span>
+              <span>Course</span>
               <p>Indian Knowledge Systems (IKS)</p>
             </div>
           </div>
 
           <div className="ft-right">
-            <h4>Project Theme</h4>
+            <h4>Research Focus</h4>
             <p>
-              A structured comparative analysis of heritage-based
-              pedagogical traditions and contemporary AI-driven
-              educational ecosystems.
+              This project presents a conceptual and structural comparison
+              between classical mentorship-based knowledge traditions and
+              contemporary data-driven educational frameworks shaped by
+              globalisation and artificial intelligence.
             </p>
 
             <div className="ft-badge">
-              Academic Year 2026
+              Academic Session 2026
             </div>
           </div>
 
         </div>
 
         <div className="ft-bottom">
-          © 2026 Project — Built for Academic & Research Purposes
+          © 2026 — Developed for Academic Evaluation & Conceptual Study
         </div>
 
       </div>

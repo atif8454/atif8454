@@ -5,78 +5,80 @@ export default function PhilosophySection() {
     <section id="philosophy" className="ph-section">
 
       <div className="ph-header">
-        <h2>Ideological Foundations</h2>
+        <h2>Philosophical Orientations</h2>
         <p>
-          The philosophical undercurrents shaping educational identity,
-          authority, and human development across eras.
+          An exploration of the conceptual beliefs that define how
+          knowledge, authority, and human potential are understood
+          within different educational epochs.
         </p>
       </div>
 
       <div className="ph-grid">
 
-        {/* Ancient Block 1 */}
+        {/* Classical Block 1 */}
         <div className="ph-card ancient">
-          <span className="ph-tag">Ancient — Metaphysics</span>
-          <h3>Unity of Knowledge</h3>
+          <span className="ph-tag">Classical — Ontology</span>
+          <h3>Reality as Interconnected Order</h3>
           <p>
-            Learning was not fragmented into subjects but perceived as an
-            interconnected web of existence — ethics, astronomy, medicine,
-            art, and spirituality formed a seamless continuum.
+            Knowledge was rooted in the belief that existence forms
+            an integrated whole. Education aimed to align the learner
+            with moral, natural, and cosmic harmony rather than
+            isolate disciplines into fragmented domains.
           </p>
         </div>
 
-        {/* Ancient Block 2 */}
+        {/* Classical Block 2 */}
         <div className="ph-card ancient">
-          <span className="ph-tag">Ancient — Discipline</span>
-          <h3>Inner Cultivation</h3>
+          <span className="ph-tag">Classical — Epistemology</span>
+          <h3>Wisdom through Experience</h3>
           <p>
-            Education emphasised mastery over the self before mastery over
-            the world. Silence, reflection, and austerity were considered
-            prerequisites for intellectual depth.
+            Truth emerged from lived practice, reflection, and
+            mentorship. Intellectual authority derived from
+            disciplined insight rather than institutional certification.
           </p>
         </div>
 
-        {/* Ancient Block 3 */}
+        {/* Classical Block 3 */}
         <div className="ph-card ancient">
-          <span className="ph-tag">Ancient — Community</span>
-          <h3>Collective Responsibility</h3>
+          <span className="ph-tag">Classical — Ethics</span>
+          <h3>Character before Competence</h3>
           <p>
-            Knowledge was preserved and transmitted as a sacred trust.
-            The learner’s growth was intertwined with the wellbeing of
-            society and cosmic order.
+            The moral formation of the learner was prioritised above
+            technical skill. Virtue, restraint, and social duty were
+            considered inseparable from intellectual achievement.
           </p>
         </div>
 
-        {/* Modern Block 1 */}
+        {/* Contemporary Block 1 */}
         <div className="ph-card modern">
-          <span className="ph-tag">Modern — Rationalism</span>
-          <h3>Evidence & Verification</h3>
+          <span className="ph-tag">Contemporary — Rational Inquiry</span>
+          <h3>Knowledge through Verification</h3>
           <p>
-            Contemporary systems prioritise empirical validation,
-            peer-reviewed frameworks, and reproducibility as markers
-            of credible knowledge.
+            Modern education is anchored in scientific reasoning,
+            systematic experimentation, and peer evaluation as the
+            foundation of credible knowledge production.
           </p>
         </div>
 
-        {/* Modern Block 2 */}
+        {/* Contemporary Block 2 */}
         <div className="ph-card modern">
-          <span className="ph-tag">Modern — Efficiency</span>
-          <h3>Outcome Optimization</h3>
+          <span className="ph-tag">Contemporary — Progressivism</span>
+          <h3>Adaptation & Innovation</h3>
           <p>
-            Structured curricula, measurable performance metrics,
-            and scalability ensure education aligns with economic
-            and technological acceleration.
+            Educational systems are structured to foster creativity,
+            adaptability, and technological fluency in response to
+            rapidly evolving global environments.
           </p>
         </div>
 
-        {/* Modern Block 3 */}
+        {/* Contemporary Block 3 */}
         <div className="ph-card modern">
-          <span className="ph-tag">Modern — Accessibility</span>
-          <h3>Democratised Learning</h3>
+          <span className="ph-tag">Contemporary — Inclusivity</span>
+          <h3>Expanded Access to Learning</h3>
           <p>
-            Digital infrastructures and open knowledge platforms
-            enable global participation, reducing geographical and
-            institutional barriers.
+            Institutional frameworks emphasise equality, diversity,
+            and digital connectivity to broaden participation and
+            reduce structural barriers.
           </p>
         </div>
 

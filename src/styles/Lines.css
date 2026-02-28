@@ -1,23 +1,28 @@
 .mindmap-section {
-  padding: 100px 8%;
-  background: #0c0f14;
+  padding: 140px 8%;
+  background: #0a1114;
   color: white;
   text-align: center;
 }
 
+/* HEADER */
 
 .mindmap-header h2 {
-  font-size: 44px;
+  font-size: 46px;
   font-weight: 500;
+  margin-bottom: 20px;
+  color: #e8fdf7;
 }
 
 .mindmap-header p {
   opacity: 0.7;
-  max-width: 600px;
-  margin: 0 auto 80px;
-  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 100px;
+  line-height: 1.8;
+  color: #cbd5e1;
 }
 
+/* WRAPPER */
 
 .mindmap-wrapper {
   position: relative;
@@ -26,18 +31,22 @@
   align-items: center;
 }
 
+/* CORE NODE */
 
 .core-node {
   position: absolute;
-  padding: 28px 40px;
+  padding: 26px 42px;
   border-radius: 50px;
-  backdrop-filter: blur(20px);
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.15);
-  font-size: 18px;
+  backdrop-filter: blur(18px);
+  background: rgba(16,185,129,0.08);
+  border: 1px solid rgba(16,185,129,0.35);
+  font-size: 16px;
   letter-spacing: 2px;
+  color: #10b981;
+  box-shadow: 0 0 25px rgba(16,185,129,0.25);
 }
 
+/* CLUSTERS */
 
 .cluster {
   width: 40%;
@@ -46,18 +55,21 @@
   gap: 30px;
 }
 
+/* LEFT */
 
 .left-cluster {
   align-items: flex-end;
   padding-right: 80px;
 }
 
+/* RIGHT */
 
 .right-cluster {
   align-items: flex-start;
   padding-left: 80px;
 }
 
+/* NODES */
 
 .node {
   padding: 18px 26px;
@@ -68,44 +80,58 @@
   transition: 0.3s ease;
 }
 
+/* Classical (Emerald Glow) */
 
-.node.warm {
-  background: rgba(255, 170, 90, 0.08);
-  border: 1px solid rgba(255, 170, 90, 0.3);
+.node.classical {
+  background: rgba(16,185,129,0.08);
+  border: 1px solid rgba(16,185,129,0.3);
 }
 
-.node.warm:hover {
-  background: rgba(255, 170, 90, 0.18);
+.node.classical:hover {
+  background: rgba(16,185,129,0.18);
+  box-shadow: 0 0 20px rgba(16,185,129,0.4);
 }
 
+/* Contemporary (Slate Accent) */
 
-.node.cool {
-  background: rgba(0, 255, 255, 0.08);
-  border: 1px solid rgba(0, 255, 255, 0.3);
+.node.contemporary {
+  background: rgba(148,163,184,0.08);
+  border: 1px solid rgba(148,163,184,0.3);
 }
 
-.node.cool:hover {
-  background: rgba(0, 255, 255, 0.18);
+.node.contemporary:hover {
+  background: rgba(148,163,184,0.18);
+  box-shadow: 0 0 20px rgba(148,163,184,0.4);
 }
 
+/* CONNECTORS */
 
 .connector {
   position: absolute;
-  width: 160px;
+  width: 180px;
   height: 1px;
   top: 50%;
 }
 
 .left-line {
   left: 35%;
-  background: linear-gradient(to right, transparent, rgba(255,170,90,0.5));
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(16,185,129,0.5)
+  );
 }
 
 .right-line {
   right: 35%;
-  background: linear-gradient(to left, transparent, rgba(0,255,255,0.5));
+  background: linear-gradient(
+    to left,
+    transparent,
+    rgba(148,163,184,0.5)
+  );
 }
 
+/* RESPONSIVE */
 
 @media (max-width: 900px) {
   .mindmap-wrapper {

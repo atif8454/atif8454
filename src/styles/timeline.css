@@ -1,27 +1,40 @@
+/* ==========================
+   SECTION
+========================== */
+
 .tl-section {
-  padding: 40px 8%;
-  background: #0b0f18;
+  padding: 120px 8%;
+  background: #0a1114;
   color: white;
   position: relative;
 }
 
+/* ==========================
+   HEADER
+========================== */
+
 .tl-header {
   text-align: center;
-  margin-bottom: 120px;
+  margin-bottom: 130px;
 }
 
 .tl-header h2 {
   font-size: 48px;
   margin-bottom: 20px;
+  color: #e8fdf7;
 }
 
 .tl-header p {
   opacity: 0.7;
-  max-width: 600px;
+  max-width: 650px;
   margin: auto;
+  line-height: 1.8;
+  color: #cbd5e1;
 }
 
-/* CONTAINER */
+/* ==========================
+   CONTAINER
+========================== */
 
 .tl-container {
   position: relative;
@@ -29,7 +42,9 @@
   margin: auto;
 }
 
-/* CENTER LINE */
+/* ==========================
+   CENTER LINE
+========================== */
 
 .tl-container::before {
   content: "";
@@ -38,36 +53,48 @@
   top: 0;
   width: 2px;
   height: 100%;
-  background: linear-gradient(to bottom, #c89b5e, #4dd8ff);
+  background: linear-gradient(
+    to bottom,
+    rgba(16,185,129,0.6),
+    rgba(148,163,184,0.4)
+  );
   transform: translateX(-50%);
-  opacity: 0.4;
+  opacity: 0.6;
 }
 
-/* ITEM */
+/* ==========================
+   ITEM
+========================== */
 
 .tl-item {
   position: relative;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 120px;
+  margin-bottom: 140px;
 }
 
-/* CONTENT */
+/* ==========================
+   CONTENT CARD
+========================== */
 
 .tl-content {
   width: 45%;
-  padding: 40px;
-  border-radius: 18px;
-  backdrop-filter: blur(18px);
-  border: 1px solid rgba(255,255,255,0.08);
-  background: rgba(255,255,255,0.04);
+  padding: 45px;
+  border-radius: 22px;
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(16,185,129,0.15);
+  background: linear-gradient(
+    135deg,
+    rgba(16,185,129,0.08),
+    rgba(255,255,255,0.02)
+  );
   transition: 0.4s ease;
 }
 
 .tl-content:hover {
   transform: translateY(-6px);
-  box-shadow: 0 0 30px rgba(255,255,255,0.08);
+  box-shadow: 0 0 35px rgba(16,185,129,0.25);
 }
 
 /* LEFT / RIGHT */
@@ -80,30 +107,37 @@
   margin-left: auto;
 }
 
-/* DOT */
+/* ==========================
+   DOT
+========================== */
 
 .tl-dot {
   position: absolute;
   left: 50%;
   width: 14px;
   height: 14px;
-  background: #4dd8ff;
+  background: #10b981;
   border-radius: 50%;
   transform: translateX(-50%);
-  box-shadow: 0 0 15px #4dd8ff;
+  box-shadow: 0 0 18px rgba(16,185,129,0.8);
 }
 
-/* DATE */
+/* ==========================
+   DATE
+========================== */
 
 .tl-date {
   font-size: 12px;
   letter-spacing: 2px;
   opacity: 0.6;
   display: block;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+  color: #34d399;
 }
 
-/* RESPONSIVE */
+/* ==========================
+   RESPONSIVE
+========================== */
 
 @media (max-width: 900px) {
 

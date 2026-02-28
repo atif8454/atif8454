@@ -1,8 +1,12 @@
+/* ==========================
+   SECTION
+========================== */
+
 .ft-section {
-  padding: 10px 8%;
-  background: linear-gradient(180deg, #0b0f18, #070b12);
+  padding: 120px 8%;
+  background: linear-gradient(180deg, #0a1114, #070c10);
   color: white;
-  border-top: 1px solid rgba(255,255,255,0.08);
+  border-top: 1px solid rgba(16,185,129,0.15);
 }
 
 .ft-container {
@@ -10,45 +14,62 @@
   margin: auto;
 }
 
-/* TOP LINE */
+/* ==========================
+   TOP LINE
+========================== */
 
 .ft-topline {
   text-align: center;
-  margin-bottom: 80px;
+  margin-bottom: 90px;
   font-size: 15px;
   opacity: 0.7;
   letter-spacing: 1px;
+  color: #cbd5e1;
 }
 
 .ft-topline span {
-  color: #4dd8ff;
+  color: #10b981;
 }
 
-/* CARD */
+/* ==========================
+   CARD
+========================== */
 
 .ft-card {
   display: flex;
-  gap: 80px;
-  padding: 60px;
-  border-radius: 20px;
-  backdrop-filter: blur(20px);
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.08);
+  gap: 90px;
+  padding: 70px;
+  border-radius: 26px;
+  backdrop-filter: blur(25px);
+  background: linear-gradient(
+    135deg,
+    rgba(16,185,129,0.06),
+    rgba(255,255,255,0.02)
+  );
+  border: 1px solid rgba(16,185,129,0.15);
+  transition: 0.4s ease;
 }
 
-/* LEFT */
+.ft-card:hover {
+  box-shadow: 0 0 50px rgba(16,185,129,0.15);
+}
+
+/* ==========================
+   LEFT
+========================== */
 
 .ft-left {
   width: 50%;
 }
 
 .ft-left h3 {
-  margin-bottom: 30px;
+  margin-bottom: 35px;
   font-size: 22px;
+  color: #e8fdf7;
 }
 
 .ft-detail {
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .ft-detail span {
@@ -57,53 +78,74 @@
   opacity: 0.6;
   display: block;
   margin-bottom: 6px;
+  color: #94a3b8;
 }
 
 .ft-detail p {
   font-size: 15px;
 }
 
-/* RIGHT */
+/* ==========================
+   RIGHT
+========================== */
 
 .ft-right {
   width: 50%;
 }
 
 .ft-right h4 {
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   font-size: 18px;
+  color: #34d399;
 }
 
 .ft-right p {
-  opacity: 0.8;
-  line-height: 1.7;
-  margin-bottom: 30px;
+  opacity: 0.85;
+  line-height: 1.8;
+  margin-bottom: 35px;
+  color: #cbd5e1;
 }
+
+/* ==========================
+   BADGE
+========================== */
 
 .ft-badge {
   display: inline-block;
-  padding: 10px 20px;
+  padding: 10px 24px;
   border-radius: 30px;
-  background: linear-gradient(90deg,#c89b5e,#4dd8ff);
-  color: black;
+  background: linear-gradient(
+    90deg,
+    #10b981,
+    #34d399
+  );
+  color: #0a1114;
   font-size: 13px;
   font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 0 25px rgba(16,185,129,0.4);
 }
 
-/* BOTTOM */
+/* ==========================
+   BOTTOM
+========================== */
 
 .ft-bottom {
   text-align: center;
-  margin-top: 80px;
+  margin-top: 100px;
   font-size: 13px;
   opacity: 0.5;
+  color: #94a3b8;
 }
 
-/* RESPONSIVE */
+/* ==========================
+   RESPONSIVE
+========================== */
 
 @media (max-width: 900px) {
   .ft-card {
     flex-direction: column;
+    gap: 60px;
   }
 
   .ft-left,

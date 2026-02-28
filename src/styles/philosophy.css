@@ -97,4 +97,147 @@
   .ph-grid {
     grid-template-columns: 1fr;
   }
+}/* ==========================
+   SECTION
+========================== */
+
+.ph-section {
+  padding: 120px 8%;
+  background: #0a1114;
+  color: white;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.ph-header {
+  text-align: center;
+  margin-bottom: 130px;
+}
+
+.ph-header h2 {
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #e8fdf7;
+}
+
+.ph-header p {
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.7;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.ph-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 70px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.ph-card {
+  padding: 55px;
+  border-radius: 24px;
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==========================
+   CLASSICAL THEME
+========================== */
+
+.ph-card.ancient {
+  background: linear-gradient(
+    135deg,
+    rgba(16,185,129,0.12),
+    rgba(16,185,129,0.04)
+  );
+  border-color: rgba(16,185,129,0.25);
+}
+
+.ph-card.ancient:hover {
+  box-shadow: 0 0 45px rgba(16,185,129,0.25);
+}
+
+/* ==========================
+   CONTEMPORARY THEME
+========================== */
+
+.ph-card.modern {
+  background: linear-gradient(
+    135deg,
+    rgba(148,163,184,0.12),
+    rgba(148,163,184,0.04)
+  );
+  border-color: rgba(148,163,184,0.25);
+}
+
+.ph-card.modern:hover {
+  box-shadow: 0 0 45px rgba(148,163,184,0.25);
+}
+
+/* ==========================
+   TAG
+========================== */
+
+.ph-tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.65;
+  display: block;
+  margin-bottom: 18px;
+}
+
+/* Slight color differentiation */
+
+.ph-card.ancient .ph-tag {
+  color: #34d399;
+}
+
+.ph-card.modern .ph-tag {
+  color: #94a3b8;
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.ph-card h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* ==========================
+   TEXT
+========================== */
+
+.ph-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  opacity: 0.85;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 1000px) {
+  .ph-grid {
+    grid-template-columns: 1fr;
+  }
 }

@@ -38,17 +38,16 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-container">
 
-        <div className="brand">
-          KhanArslan <span>IKS</span>
+        <div 
+        onClick={scrollToTop}
+        className="brand">
+          KhanAtif <span>IKS</span>
         </div>
 
         <nav className="menu">
-          <a href="/" onClick={scrollToTop} className={active === "hero" ? "active" : ""}>
-            Hero
-          </a>
-          <a href="#mindmap" className={active === "mindmap" ? "active" : ""}>Mind Map</a>
-          <a href="#comparison" className={active === "comparison" ? "active" : ""}>Comparison</a>
-          <a href="#philosophy" className={active === "philosophy" ? "active" : ""}>Philosophy</a>
+           <a href="#mindmap" className={active === "mindmap" ? "active" : ""}>Mind Map</a>
+          <a href="#comparison" className={active === "comparison" ? "active" : ""}>Diffrentiation</a>
+          <a href="#philosophy" className={active === "philosophy" ? "active" : ""}>Beliefs</a>
           <a href="#timeline" className={active === "timeline" ? "active" : ""}>Timeline</a>
         </nav>
 
